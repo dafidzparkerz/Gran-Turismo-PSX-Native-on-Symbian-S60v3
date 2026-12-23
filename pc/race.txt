@@ -1,0 +1,23 @@
+760 START 6
+900 X 6
+1000 shot
+1050 X 6
+1150 shot
+1200 X 6
+1300 shot
+1350 X 6
+1450 shot
+1500 X 6
+1600 shot
+1650 X 6
+1750 shot
+1800 X 6
+1900 shot
+1950 X 6
+2050 shot
+2100 X 6
+2200 shot
+2300 X 6
+2400 shot
+2600 shot
+2601 end

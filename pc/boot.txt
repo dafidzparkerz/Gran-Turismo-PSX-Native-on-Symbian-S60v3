@@ -1,0 +1,9 @@
+40 shot
+100 shot
+170 shot
+700 shot
+760 START 6
+900 shot
+1000 shot
+1200 shot
+1201 end
